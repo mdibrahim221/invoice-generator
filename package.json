@@ -1,0 +1,34 @@
+{
+  "name": "invoicepro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.562.0",
+    "@supabase/supabase-js": "^2.89.0",
+    "react-hook-form": "^7.68.0",
+    "@hookform/resolvers": "^5.2.0",
+    "zod": "^4.2.0",
+    "recharts": "^3.6.0",
+    "jspdf": "^4.2.0",
+    "jspdf-autotable": "^5.0.0",
+    "@radix-ui/react-slot": "^1.2.4",
+    "class-variance-authority": "^0.7.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "postcss": "^8.5.0"
+  }
+}
